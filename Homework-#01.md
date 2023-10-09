@@ -1,1 +1,1 @@
-![image](https://github.com/jiwon111111/jiwon/assets/144186552/350eb960-c625-43ea-a179-4863e3e2af95)
+![image](https://github.com/jiwon111111/jiwon/assets/144186552/3f6c38e2-b804-4b3f-997f-c1129125386b)
