@@ -21,13 +21,20 @@
  speadsheet의 필드 확인(콘텐츠명, 시군구, 위도, 경도 등)
 ![image](https://github.com/jiwon111111/jiwon/assets/144186552/df164802-e2ec-4ea4-9560-75536b69c2f8)
 
+
  조인 필드와 대상 필드에 각각 시,군,구 정보가 들어있는 필드 선택
 ![image](https://github.com/jiwon111111/jiwon/assets/144186552/e2bc35de-69a6-4e3b-98ea-46f9f925c64f)
 
- 조인 결과
+ 조인 결과 
 ![image](https://github.com/jiwon111111/jiwon/assets/144186552/2e804f19-394c-4b4e-a118-23b67b17d9ef)
 
-(3) 
+(3) 지오래퍼런싱
 
+ 부산명소지도 다운로드
+![image](https://github.com/jiwon111111/jiwon/assets/144186552/29195e52-9865-42fe-b698-48fe22526de6)
 
- 
+ 10개의 GCP 입력 후 실행
+![image](https://github.com/jiwon111111/jiwon/assets/144186552/d837c0e9-0948-4711-b1bd-faa93cd63c18)
+
+ 지오래퍼런싱 결과 지도 경계에 맞춰 이미지가 변환됨
+![image](https://github.com/jiwon111111/jiwon/assets/144186552/38dd9686-750b-4fe5-9470-c9bfe8a29526)
