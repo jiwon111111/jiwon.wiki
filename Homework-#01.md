@@ -18,7 +18,16 @@
  부산공공데이터포털 -> 부산명소정보 xls파일 다운로드
 ![image](https://github.com/jiwon111111/jiwon/assets/144186552/beb54037-1a5c-46c4-a9ab-beb7bcd69082)
 
- 
+ speadsheet의 필드 확인(콘텐츠명, 시군구, 위도, 경도 등)
 ![image](https://github.com/jiwon111111/jiwon/assets/144186552/df164802-e2ec-4ea4-9560-75536b69c2f8)
+
+ 조인 필드와 대상 필드에 각각 시,군,구 정보가 들어있는 필드 선택
+![image](https://github.com/jiwon111111/jiwon/assets/144186552/e2bc35de-69a6-4e3b-98ea-46f9f925c64f)
+
+ 조인 결과
+![image](https://github.com/jiwon111111/jiwon/assets/144186552/2e804f19-394c-4b4e-a118-23b67b17d9ef)
+
+(3) 
+
 
  
